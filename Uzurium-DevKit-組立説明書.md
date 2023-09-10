@@ -62,7 +62,7 @@
 <img src="https://github.com/fooping-tech/Uzurium/assets/4471301/7c86daf0-8565-407a-9ab3-9c88ba2d461b" width="300px" />
 
 ### Uzurium基板にフォトセンサを半田付けする
-
+RPH1を100Ωへ変更する
 <img src="https://github.com/fooping-tech/Uzurium/assets/4471301/f820eb61-3148-4d95-8cb9-68ec72811327" width="300px" />
 
 ### Uzurium基板にNEO PIXEL LEDを半田付けする
